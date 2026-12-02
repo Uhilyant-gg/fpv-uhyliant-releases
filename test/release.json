@@ -1,21 +1,21 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.35",
-  "build": 2035,
+  "version": "2.0.36",
+  "build": 2036,
   "mandatory": false,
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.35-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.35/FPV-Uhyliant-v2.0.35-test-UA-Windows.zip",
-    "sha256": "48a3fde5728da2067ea8d26f206c72396b3697b77b88c3752429207bc8e1d9c6"
+    "file": "FPV-Uhyliant-v2.0.36-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.36/FPV-Uhyliant-v2.0.36-test-UA-Windows.zip",
+    "sha256": "518b6621c2f833425d1f4b30077e2273c18d483766399dbca9f0ea1cf7f88d62"
   },
   "releaseNotes": [
-    "Map no longer freezes on a long trail; OSD reticle and horizon chosen from pictures with new kinds; every Starlink dish reading, its sky map and attitude; dish mount angle learned in flight; map arrow heading without a compass"
+    "Компактні «Зв’язок» і «Обладнання», карта неба з позначкою антени, кнопки в окремих вікнах, живлення й температура камери; відео без перестановки пакетів"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "ovbrxyyjGbMFEWvgrsYnu2oJdjMxEh001EAOWCLJOWi3zJEAwpcWYA7ReW9eHj/RN/YUtwdKbuwZGcFxESh4BQ=="
+    "value": "AXZxTlib87cBK9fwllM9K1Vqh9xQYVzcC091FSuAgoRSyMIWqHOrwnkyG184Z1EMSKOzH9R0YdwBRmjTKt2TAQ=="
   }
 }
