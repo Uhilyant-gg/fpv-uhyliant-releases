@@ -1,0 +1,21 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.34",
+  "build": 2034,
+  "mandatory": false,
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.34-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.34/FPV-Uhyliant-v2.0.34-test-UA-Windows.zip",
+    "sha256": "437af468b38c730dfec406fc33ab2eec6e419ed72d1c51c8588164478254bc9f"
+  },
+  "releaseNotes": [
+    "Горизонт на всю картинку; слід і остання позиція на карті, копіювання координат; Картинка для кожного потоку; пресети тепловізора з режимів карти захоплення; клавіші 1-0 на потік на весь екран"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "a69fC1uh2ni6qiCLdaC/OU5w9QFhiHUnWyMI7cYhvrnf4BN6BhJ/X4MADv53yIPUJ+1h1bTtpxOtedRiwGBmBw=="
+  }
+}

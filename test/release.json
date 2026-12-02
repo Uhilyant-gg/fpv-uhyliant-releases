@@ -1,21 +1,21 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.33",
-  "build": 2033,
+  "version": "2.0.34",
+  "build": 2034,
   "mandatory": false,
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.33-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.33/FPV-Uhyliant-v2.0.33-test-UA-Windows.zip",
-    "sha256": "89b913d07b1db9b76a4c1804d861256f795ac40347064f3599302d039a2588d4"
+    "file": "FPV-Uhyliant-v2.0.34-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.34/FPV-Uhyliant-v2.0.34-test-UA-Windows.zip",
+    "sha256": "437af468b38c730dfec406fc33ab2eec6e419ed72d1c51c8588164478254bc9f"
   },
   "releaseNotes": [
-    "Симуляція польотних показників зі справжнім FPV-польотом і сценаріями; Картинка потоку; окремі вікна Windows; нова панель звуку; напівпрозорі вікна; LIVE біля REC; значок на панелі задач"
+    "Горизонт на всю картинку; слід і остання позиція на карті, копіювання координат; Картинка для кожного потоку; пресети тепловізора з режимів карти захоплення; клавіші 1-0 на потік на весь екран"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "5U3TT4thTv2jJ26IZU793oRAWgHOlkk8jjko3GhBuAYPZzWgpBdHvEta1DxejHodl9YAyrbw3bH6H6YI1e4sBQ=="
+    "value": "a69fC1uh2ni6qiCLdaC/OU5w9QFhiHUnWyMI7cYhvrnf4BN6BhJ/X4MADv53yIPUJ+1h1bTtpxOtedRiwGBmBw=="
   }
 }
