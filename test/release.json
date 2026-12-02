@@ -1,21 +1,21 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.36",
-  "build": 2036,
+  "version": "2.0.37",
+  "build": 2037,
   "mandatory": false,
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.36-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.36/FPV-Uhyliant-v2.0.36-test-UA-Windows.zip",
-    "sha256": "518b6621c2f833425d1f4b30077e2273c18d483766399dbca9f0ea1cf7f88d62"
+    "file": "FPV-Uhyliant-v2.0.37-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.37/FPV-Uhyliant-v2.0.37-test-UA-Windows.zip",
+    "sha256": "bc2640317564f20936740e9cfa9e04a137ee9dd30209f81cb453ce9d689b9592"
   },
   "releaseNotes": [
-    "Компактні «Зв’язок» і «Обладнання», карта неба з позначкою антени, кнопки в окремих вікнах, живлення й температура камери; відео без перестановки пакетів"
+    "Пресети відео керують потоками в камері («Зараз у камері»), польотний екран без меню, «Обладнання» в одному стилі, бічні вікна однієї ширини"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "AXZxTlib87cBK9fwllM9K1Vqh9xQYVzcC091FSuAgoRSyMIWqHOrwnkyG184Z1EMSKOzH9R0YdwBRmjTKt2TAQ=="
+    "value": "XT5m2PXcaZE5c3WJuDziS09EdlHrCLWXr/3SYVBQMYh8fh2uMoJKHV8GKsV1USuo+EBYYEtdu9PAYIHSb1soCg=="
   }
 }
