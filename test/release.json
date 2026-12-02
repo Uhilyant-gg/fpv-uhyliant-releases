@@ -1,0 +1,21 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.32",
+  "build": 2032,
+  "mandatory": false,
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.32-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.32/FPV-Uhyliant-v2.0.32-test-UA-Windows.zip",
+    "sha256": "fcca00d72ca145d82c4308d14335db4c821a3959608ad116555595c97706a578"
+  },
+  "releaseNotes": [
+    "OSD drag in the app, map window moves and resizes, stacked windows, OSD settings as cards, Польотні логи, new icons, LICENSE; first release from the public releases repository"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "52f5MryAGgBff54pipGpJuQSApFZSWMXc+USmk2YAdkCyKDLuNB/cU7sepBWilcWmd6B6eY74ukzD8zRkij8BA=="
+  }
+}
