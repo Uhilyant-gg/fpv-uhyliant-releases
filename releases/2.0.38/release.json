@@ -1,0 +1,21 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.38",
+  "build": 2038,
+  "mandatory": false,
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.38-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.38/FPV-Uhyliant-v2.0.38-test-UA-Windows.zip",
+    "sha256": "4a3eae8dbc1d8608d9375cffc2f4784950bf0da3c7254fa946270bf9f87f79b6"
+  },
+  "releaseNotes": [
+    "Пресети вмикаються біля номера камери, без паузи картинки; стандарт 1280x720"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "s5FzjJcbdotidmz2FRf21kPN/FUzQ7PZW+pqvhkmKjHKIVMy5YYslHcKnExzVh/Kt0LeTALaWHeQ88K2qIyrCQ=="
+  }
+}
