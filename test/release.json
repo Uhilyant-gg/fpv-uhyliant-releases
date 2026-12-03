@@ -1,21 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.38",
-  "build": 2038,
+  "version": "2.0.39",
+  "build": 2039,
   "mandatory": false,
+  "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.38-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.38/FPV-Uhyliant-v2.0.38-test-UA-Windows.zip",
-    "sha256": "4a3eae8dbc1d8608d9375cffc2f4784950bf0da3c7254fa946270bf9f87f79b6"
+    "file": "FPV-Uhyliant-v2.0.39-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.39/FPV-Uhyliant-v2.0.39-test-UA-Windows.zip",
+    "sha256": "28e8669292cc4f50dab5ee715ff846cb89830b26288bf59850803c664e581d26"
   },
   "releaseNotes": [
-    "Пресети вмикаються біля номера камери, без паузи картинки; стандарт 1280x720"
+    "Пульт і всі канали TX16S, керування дроном через станцію (агент камери, failsafe), де обривався зв’язок, якість Starlink, затримка відео, сторож камери"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "s5FzjJcbdotidmz2FRf21kPN/FUzQ7PZW+pqvhkmKjHKIVMy5YYslHcKnExzVh/Kt0LeTALaWHeQ88K2qIyrCQ=="
+    "value": "lljjN8dnBCgSZsP740MsMLpqRw2F6HIxiY5vtoeBLr1k9od7j6J6KNzr/SwsPYzZ2k7/IFIyF+e0rO9tV7LmAA=="
   }
 }
