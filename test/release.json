@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.39",
-  "build": 2039,
+  "version": "2.0.40",
+  "build": 2040,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.39-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.39/FPV-Uhyliant-v2.0.39-test-UA-Windows.zip",
-    "sha256": "28e8669292cc4f50dab5ee715ff846cb89830b26288bf59850803c664e581d26"
+    "file": "FPV-Uhyliant-v2.0.40-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.40/FPV-Uhyliant-v2.0.40-test-UA-Windows.zip",
+    "sha256": "e9a13e1fa50ede52b28fa6bf7c82ded2a7ed2893f62a9344a441202da3905e8e"
   },
   "releaseNotes": [
-    "Пульт і всі канали TX16S, керування дроном через станцію (агент камери, failsafe), де обривався зв’язок, якість Starlink, затримка відео, сторож камери"
+    "Owner's remarks on 2.0.39: AUTO limits typed and kept, recording settings in station settings, instructions fold, radio status by script (AETR), warnings per OSD preset, camera reboot in Hardware"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "lljjN8dnBCgSZsP740MsMLpqRw2F6HIxiY5vtoeBLr1k9od7j6J6KNzr/SwsPYzZ2k7/IFIyF+e0rO9tV7LmAA=="
+    "value": "TkFSbKl9XwIsOANws5R44YCF9h0qVLjtHOcJFVg36oyORzGOcFlcAconbBm+GC5nDsEOl+/9xwfLXGPETynAAg=="
   }
 }

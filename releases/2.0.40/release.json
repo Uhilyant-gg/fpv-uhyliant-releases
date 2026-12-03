@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.40",
+  "build": 2040,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.40-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.40/FPV-Uhyliant-v2.0.40-test-UA-Windows.zip",
+    "sha256": "e9a13e1fa50ede52b28fa6bf7c82ded2a7ed2893f62a9344a441202da3905e8e"
+  },
+  "releaseNotes": [
+    "Owner's remarks on 2.0.39: AUTO limits typed and kept, recording settings in station settings, instructions fold, radio status by script (AETR), warnings per OSD preset, camera reboot in Hardware"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "TkFSbKl9XwIsOANws5R44YCF9h0qVLjtHOcJFVg36oyORzGOcFlcAconbBm+GC5nDsEOl+/9xwfLXGPETynAAg=="
+  }
+}
