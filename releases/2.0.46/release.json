@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.46",
+  "build": 2046,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.46-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.46/FPV-Uhyliant-v2.0.46-test-UA-Windows.zip",
+    "sha256": "198cc94e835c74caf48af548fd6ae78fa6470fa14df4b0372a41012a63454488"
+  },
+  "releaseNotes": [
+    "Виправлення за тестами 2.0.45: підказки, ZeroTier 1.14.2, діагностика, прошивка через адаптер зі схемами, слід на карті, «Обладнання» без «⋯», застаріла камера не летить."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "klzCBgJ7cIBUfiu4q4Q0dVUlJBAR1hrvxTsjoDXDOCQ8PKLHKJmDeF8sSrmAvBgGyT7UlFSivZlEDQeRBEvLDQ=="
+  }
+}
