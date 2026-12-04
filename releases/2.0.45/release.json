@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.45",
+  "build": 2045,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.45-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.45/FPV-Uhyliant-v2.0.45-test-UA-Windows.zip",
+    "sha256": "ed034a15afccda942291f600330c701fdc99cebcfdd6c978ce5613201acfe57c"
+  },
+  "releaseNotes": [
+    "Update button on the camera card, no Service (flashing in Devices, diagnostics in station settings), flashing finds the camera by itself, firewall rule for TFTP, real camera bitrate on the flight bar, CPU load advice"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "3zxM1E7dSaDmuplYQFuQVp4HsYBVkypO111+5Ge5y8DeSeipwfEiTn6YIQPx4h5fWtMbe9N8rA1MBm6mDkaVBA=="
+  }
+}
