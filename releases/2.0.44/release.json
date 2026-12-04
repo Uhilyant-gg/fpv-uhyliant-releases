@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.44",
+  "build": 2044,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.44-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.44/FPV-Uhyliant-v2.0.44-test-UA-Windows.zip",
+    "sha256": "cc10c26290c15fdaf94f8bbdaf5aa673447901ecb3c64dadf270df9d65fbceec"
+  },
+  "releaseNotes": [
+    "Власний програвач відео без затримки (основне відео, Кам 2, додаткові вікна); попередження для кожного сценарію симуляції; плитка OSD «Зв’язок по IP»; виправлення за тестами 2.0.43"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "IdkVPLcZvSEzB9O+iz01fcZZpS8Iodj299MFqjeyllYyminsE2iblkFce9W8ap/bAKZEbs7LlkuJmd5Bv2IjAA=="
+  }
+}
