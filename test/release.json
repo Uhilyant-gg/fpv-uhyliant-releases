@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.42",
-  "build": 2042,
+  "version": "2.0.43",
+  "build": 2043,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.42/FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
-    "sha256": "b8b51af2e83c753c6b0013d1d63ca0eac2146b375d4d5dc5b0d9c74206e6f151"
+    "file": "FPV-Uhyliant-v2.0.43-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.43/FPV-Uhyliant-v2.0.43-test-UA-Windows.zip",
+    "sha256": "7bae4797d1c5714796d77a59bf2dc0826129fd0be010566d9e6417731f25be88"
   },
   "releaseNotes": [
-    "Camera flashing without the network (USB-UART and CH341A), reorganised controller panel"
+    "Windows runtime stability with Python 3.11"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "yGEXNnE0XTILfWFyKqDEdehMRWBsBzh/XzHsG5Hh5Y0UmmzgzjlqGYEA39nMycoGzSnAgk0xEnJ08dZwVBceBA=="
+    "value": "v+XmMBKwMMmlTEPMHuYxtWSY3sM8LhTDYPV/ghq+UU6/C96mbZjZWxBH8cd1x+jmmQblEG4AtDM1b3u0kHrqAA=="
   }
 }
