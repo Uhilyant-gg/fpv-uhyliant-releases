@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.42",
+  "build": 2042,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.42/FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
+    "sha256": "b8b51af2e83c753c6b0013d1d63ca0eac2146b375d4d5dc5b0d9c74206e6f151"
+  },
+  "releaseNotes": [
+    "Camera flashing without the network (USB-UART and CH341A), reorganised controller panel"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "yGEXNnE0XTILfWFyKqDEdehMRWBsBzh/XzHsG5Hh5Y0UmmzgzjlqGYEA39nMycoGzSnAgk0xEnJ08dZwVBceBA=="
+  }
+}

@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.41",
-  "build": 2041,
+  "version": "2.0.42",
+  "build": 2042,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.41-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.41/FPV-Uhyliant-v2.0.41-test-UA-Windows.zip",
-    "sha256": "8cbe25bc728d2b2c9e651427571ea35c6e5d8632aad8b683d36734223b0e8e89"
+    "file": "FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.42/FPV-Uhyliant-v2.0.42-test-UA-Windows.zip",
+    "sha256": "b8b51af2e83c753c6b0013d1d63ca0eac2146b375d4d5dc5b0d9c74206e6f151"
   },
   "releaseNotes": [
-    "Owner's remarks on 2.0.40: Starlink panel without extra buttons, wheel zoom in the simulation, one PC network line in Link"
+    "Camera flashing without the network (USB-UART and CH341A), reorganised controller panel"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "vpOVWeiR9XmAwC9BDWX9zGVXXI1TXMvhatdRYWY+VEsX8cfj+VRh4QoPC1mc2MkAANQMP24pB1aVJvMIFoZ0Aw=="
+    "value": "yGEXNnE0XTILfWFyKqDEdehMRWBsBzh/XzHsG5Hh5Y0UmmzgzjlqGYEA39nMycoGzSnAgk0xEnJ08dZwVBceBA=="
   }
 }
