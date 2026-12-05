@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.53",
+  "build": 2053,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.53/FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
+    "sha256": "1c17f4441e9e64d49600e94278f066b9df71e00c13666eaf025b974b5d428626"
+  },
+  "releaseNotes": [
+    "«Додавання камери» одним вікном; налаштування польотного екрана без симуляції"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "KMSX/j5934B62/evYxRSr1hNlIWj039w5wJk/ihbYZbihiuc4sSnRe1TveXF14c08W5+TGIiFKWuvHeEK4UzAg=="
+  }
+}

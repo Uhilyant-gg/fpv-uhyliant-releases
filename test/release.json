@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.52",
-  "build": 2052,
+  "version": "2.0.53",
+  "build": 2053,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.52-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.52/FPV-Uhyliant-v2.0.52-test-UA-Windows.zip",
-    "sha256": "b7c03995ebc1f04fbb35d939273684dd9aaf757d66d1a2dd0fa3164ef99c3bbe"
+    "file": "FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.53/FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
+    "sha256": "1c17f4441e9e64d49600e94278f066b9df71e00c13666eaf025b974b5d428626"
   },
   "releaseNotes": [
-    "Чиста картинка при втратах; пресети відео на станції; архів пристроїв; прошивка своєю станцією; «Вказати IP»; налаштування польотного екрана; сценарії з віртуальною камерою"
+    "«Додавання камери» одним вікном; налаштування польотного екрана без симуляції"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "B+57Sa5PbYc9CkCC9XeDeAsO1x05tazinGa65FBFx+XkWwgn7P80ev57HkZg5jMh11U/z9fbaObQUcZ/bewMDQ=="
+    "value": "KMSX/j5934B62/evYxRSr1hNlIWj039w5wJk/ihbYZbihiuc4sSnRe1TveXF14c08W5+TGIiFKWuvHeEK4UzAg=="
   }
 }
