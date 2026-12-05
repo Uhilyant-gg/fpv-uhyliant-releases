@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.49",
-  "build": 2049,
+  "version": "2.0.50",
+  "build": 2050,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.49-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.49/FPV-Uhyliant-v2.0.49-test-UA-Windows.zip",
-    "sha256": "1026f557bfb72b462ce27e4fc7e65bfd871786f5f80e7d433b1460257d62bedf"
+    "file": "FPV-Uhyliant-v2.0.50-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.50/FPV-Uhyliant-v2.0.50-test-UA-Windows.zip",
+    "sha256": "2efe0fcba793e2d5efac6cbf80433015fbc728706f49c4e976abd0d6b3619347"
   },
   "releaseNotes": [
-    "Менше кнопок: «Обладнання» лише стан, обслуговування камери в ⚙, тиха перевірка перед польотом, «Звіти» в «Польотних логах»"
+    "«Налаштувати» у «Пульті», підказки OSD, «⚠ Втрачено» біля «Вийти», надійніше створення групи ZeroTier"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "geTJL6993qa3fPiDoMNYsAPVZbv8tBWfCVQ+HE2EVEq9J3ChXjR5ENyUgUTpb71djR386J2Tv3W+bs0J00v7Bg=="
+    "value": "jFQ29SoBwjUP0ZW0RkCyswFX6LG1QleU8mAW4BjusyVCVhKzwLFPYt1Nsf+8AiN3r27aF6NqphWS6LNHdR7DDg=="
   }
 }

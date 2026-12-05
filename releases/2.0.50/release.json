@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.50",
+  "build": 2050,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.50-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.50/FPV-Uhyliant-v2.0.50-test-UA-Windows.zip",
+    "sha256": "2efe0fcba793e2d5efac6cbf80433015fbc728706f49c4e976abd0d6b3619347"
+  },
+  "releaseNotes": [
+    "«Налаштувати» у «Пульті», підказки OSD, «⚠ Втрачено» біля «Вийти», надійніше створення групи ZeroTier"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "jFQ29SoBwjUP0ZW0RkCyswFX6LG1QleU8mAW4BjusyVCVhKzwLFPYt1Nsf+8AiN3r27aF6NqphWS6LNHdR7DDg=="
+  }
+}
