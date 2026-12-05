@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.51",
+  "build": 2051,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.51-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.51/FPV-Uhyliant-v2.0.51-test-UA-Windows.zip",
+    "sha256": "99502ab0b71a568c07cfcac48e14c80b827f4729e9547a485f997623ee4b5272"
+  },
+  "releaseNotes": [
+    "«Захист від втрат» (FEC для відео, команди керування двічі), постійний ID камери, рядок IPv6, виправлення з тестів 2.0.50"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "CKwuD2MCkG46FBFBNAlsyclv6S+alubh/kSmrEbsoSjwBY/mm2o3XmWj42irng1pxgr93c28XWHxhR2f0TRXBQ=="
+  }
+}
