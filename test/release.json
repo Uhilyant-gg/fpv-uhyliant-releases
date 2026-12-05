@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.47",
-  "build": 2047,
+  "version": "2.0.48",
+  "build": 2048,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.47-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.47/FPV-Uhyliant-v2.0.47-test-UA-Windows.zip",
-    "sha256": "0c561f9f784d66f3e54d8f497e131eae567dddb79474fa2e0bb336225d327495"
+    "file": "FPV-Uhyliant-v2.0.48-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.48/FPV-Uhyliant-v2.0.48-test-UA-Windows.zip",
+    "sha256": "ca864b8cc9d6c8004e6013474f8e49e9fa42e994c51c07bd8426967cb2f4feb2"
   },
   "releaseNotes": [
-    "Video over UDP (TCP only as spare), Allow UDP in Windows Firewall, Saver preset, compression ceiling and key frame on loss, simulation follows every scenario, ZeroTier signer fix, no Diagnostics tab"
+    "«Підготовка камери» після прошивки, «Дрон втрачено», власні паролі камер, забування після вимкнення, агент камери завжди, «Керування по IP» на OSD, звіти про збої"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "pdvuSaF7hb3MgMYWp9/n7JFb9s5fs+M/nHAucD3Yqpe1fFOCbqNR5LLlYiEIyfj9502qNLGrm4qB31nbLbH6BQ=="
+    "value": "3A5cayg34cktU4W8si+S9Y7zQ0bilQ3znETDjDoe9ElRAeQu9GZHaDk7dWfnk2hZ0CwjkmY/mgMwg8sZeA/WDg=="
   }
 }
