@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.56",
-  "build": 2056,
+  "version": "2.0.57",
+  "build": 2057,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.56-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.56/FPV-Uhyliant-v2.0.56-test-UA-Windows.zip",
-    "sha256": "e0b603a8be51d82bb39d3e32ceb62f94c7a3f7e649ff7f5017ce3bc375e84178"
+    "file": "FPV-Uhyliant-v2.0.57-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.57/FPV-Uhyliant-v2.0.57-test-UA-Windows.zip",
+    "sha256": "2215d146fa76a250659ed40c922f7908e0584a437af7807ad7a477089e252efe"
   },
   "releaseNotes": [
-    "Камера SSC30KQ визначається правильно, старий лаунчер видаляється, сервер видаляється без переходу, інший дисплей з польотного екрана, швидша збірка"
+    "Нова прошивка OpenIPC: перше налаштування, лише перевірена версія 2.6.12.05-lite, один пароль на камери, ZeroTier на камері, перегрів."
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "PQbrXOnS3gI6qBRNU9P4DkOhlT2HJ7U/5eJUXuWu/HStIWeiCRYAlGaF6EVFxOODU2pKcWXm5O+fOD1q/2PGAg=="
+    "value": "vI9I3dT3EYzMx78oSRisLSjI87Wayx2Lfe5bgkOxBfm4vK0ABQ8hFIB+pNENNUc5JsFPnwcDkuTrBCy1F8o5BQ=="
   }
 }
