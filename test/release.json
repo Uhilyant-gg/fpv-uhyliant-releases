@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.54",
-  "build": 2054,
+  "version": "2.0.55",
+  "build": 2055,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.54-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.54/FPV-Uhyliant-v2.0.54-test-UA-Windows.zip",
-    "sha256": "0d1d873a5903ff4f924330db649f4d9ece66d95511c081761bb4f08d9e257d5e"
+    "file": "FPV-Uhyliant-v2.0.55-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.55/FPV-Uhyliant-v2.0.55-test-UA-Windows.zip",
+    "sha256": "63c60c1e554abe852521dcf78b6575709bf731c17343ba436c18d5c61b5c0c98"
   },
   "releaseNotes": [
-    "Зв’язок-ланцюжок, мережа сама підлаштовується, відео плавніше й розпаковує відеокарта, «Чіткість відео», нові пресети, виправлення групи"
+    "Справжня камера OpenIPC розпізнається, опис знайденого пристрою, лаунчер без хибної тривоги антивірусу"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "YmZlhYwZLmJe0Hc5aORfZe1m4hihd1GqzZCT8ppud1l7e2Q452CX2Z1tbcM3kdLJJ5QETSvmy1q7fDznAz+iAg=="
+    "value": "/E+aMkuDfZFc+FRK2ZFDoBLQTbR3VE/CV+mXNYTthfPuP4gALiCv+uVHdyNcLO566anxmy8p9yaktRRiFXZsBA=="
   }
 }
