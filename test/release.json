@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.53",
-  "build": 2053,
+  "version": "2.0.54",
+  "build": 2054,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.53/FPV-Uhyliant-v2.0.53-test-UA-Windows.zip",
-    "sha256": "1c17f4441e9e64d49600e94278f066b9df71e00c13666eaf025b974b5d428626"
+    "file": "FPV-Uhyliant-v2.0.54-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.54/FPV-Uhyliant-v2.0.54-test-UA-Windows.zip",
+    "sha256": "0d1d873a5903ff4f924330db649f4d9ece66d95511c081761bb4f08d9e257d5e"
   },
   "releaseNotes": [
-    "«Додавання камери» одним вікном; налаштування польотного екрана без симуляції"
+    "Зв’язок-ланцюжок, мережа сама підлаштовується, відео плавніше й розпаковує відеокарта, «Чіткість відео», нові пресети, виправлення групи"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "KMSX/j5934B62/evYxRSr1hNlIWj039w5wJk/ihbYZbihiuc4sSnRe1TveXF14c08W5+TGIiFKWuvHeEK4UzAg=="
+    "value": "YmZlhYwZLmJe0Hc5aORfZe1m4hihd1GqzZCT8ppud1l7e2Q452CX2Z1tbcM3kdLJJ5QETSvmy1q7fDznAz+iAg=="
   }
 }
