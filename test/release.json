@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.57",
-  "build": 2057,
+  "version": "2.0.58",
+  "build": 2058,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.57-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.57/FPV-Uhyliant-v2.0.57-test-UA-Windows.zip",
-    "sha256": "2215d146fa76a250659ed40c922f7908e0584a437af7807ad7a477089e252efe"
+    "file": "FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.58/FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
+    "sha256": "ee708064cc9f9466b7f55c24c108c07011c92cf25780d34f0f6c95d509970bff"
   },
   "releaseNotes": [
-    "Нова прошивка OpenIPC: перше налаштування, лише перевірена версія 2.6.12.05-lite, один пароль на камери, ZeroTier на камері, перегрів."
+    "Прошивка по мережі знову працює; вибір прошивки в «Додати»; головний екран лише для готової камери; пошук швидший; одна станція"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "vI9I3dT3EYzMx78oSRisLSjI87Wayx2Lfe5bgkOxBfm4vK0ABQ8hFIB+pNENNUc5JsFPnwcDkuTrBCy1F8o5BQ=="
+    "value": "hHZTyzchYasVnNZl7fVgOwMI2AlLqKVZHGhcpE6JEK6bM+IqVn/fnWpgp9JIa75RvsRWzJwIlF1FsMQUspZ2CA=="
   }
 }

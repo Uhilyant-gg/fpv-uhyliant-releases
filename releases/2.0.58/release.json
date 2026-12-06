@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.58",
+  "build": 2058,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.58/FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
+    "sha256": "ee708064cc9f9466b7f55c24c108c07011c92cf25780d34f0f6c95d509970bff"
+  },
+  "releaseNotes": [
+    "Прошивка по мережі знову працює; вибір прошивки в «Додати»; головний екран лише для готової камери; пошук швидший; одна станція"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "hHZTyzchYasVnNZl7fVgOwMI2AlLqKVZHGhcpE6JEK6bM+IqVn/fnWpgp9JIa75RvsRWzJwIlF1FsMQUspZ2CA=="
+  }
+}
