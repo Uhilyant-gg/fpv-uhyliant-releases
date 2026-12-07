@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.63",
+  "build": 2063,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.63-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.63/FPV-Uhyliant-v2.0.63-test-UA-Windows.zip",
+    "sha256": "cdeeac673405ea5642f8c7f8468d6cd137d371a9df06dbe70fd762dbd2db1d5e"
+  },
+  "releaseNotes": [
+    "Станція не зависає від OSD польотника; пам'ять не росте; OSD польотника з горизонтом; безпечний пошук польотника; прошивка камери v0.2.1 і кнопка «Оновити»; правдиве «Обладнання»; звіт «Камера зникла»."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "DV94br/FyW/EBqyfiUaXsZ7+YZZDBPVlXvXxCRMkJVzWEfOqQFb9swjPTPIH/UUAHpDd5+q6pp3ARDzchE2jCg=="
+  }
+}
