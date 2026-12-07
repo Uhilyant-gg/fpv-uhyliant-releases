@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.58",
-  "build": 2058,
+  "version": "2.0.59",
+  "build": 2059,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.58/FPV-Uhyliant-v2.0.58-test-UA-Windows.zip",
-    "sha256": "ee708064cc9f9466b7f55c24c108c07011c92cf25780d34f0f6c95d509970bff"
+    "file": "FPV-Uhyliant-v2.0.59-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.59/FPV-Uhyliant-v2.0.59-test-UA-Windows.zip",
+    "sha256": "2702a7a8eb044277914d6ce78b397e31af65c0dd60adff9e0871e94ceac3adde"
   },
   "releaseNotes": [
-    "Прошивка по мережі знову працює; вибір прошивки в «Додати»; головний екран лише для готової камери; пошук швидший; одна станція"
+    "Наша прошивка v0.2.0: ІЧ-фільтр, картинка в картинці, WireGuard; зум і вікно ділянки; FPV-налаштування на справжній камері"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "hHZTyzchYasVnNZl7fVgOwMI2AlLqKVZHGhcpE6JEK6bM+IqVn/fnWpgp9JIa75RvsRWzJwIlF1FsMQUspZ2CA=="
+    "value": "r8ynpfP5mzVGQvk/Nm18eRPnxEH+2H3ZgTFzol8HqZ2YdMylFyHcMnlCMkSLlWbX/4quY6z+rn637poHOW/+Dg=="
   }
 }
