@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.0.61",
-  "build": 2061,
+  "version": "2.0.62",
+  "build": 2062,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.0.61-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.61/FPV-Uhyliant-v2.0.61-test-UA-Windows.zip",
-    "sha256": "3daf34cc310a3012d3fd8516fabdf1843f3859d1998adfe698e0f7add82e1f39"
+    "file": "FPV-Uhyliant-v2.0.62-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.62/FPV-Uhyliant-v2.0.62-test-UA-Windows.zip",
+    "sha256": "fe9063f8a7cd8cbed10f6834f95f3b443afe8a959d64f5fbbe028733c981ee3a"
   },
   "releaseNotes": [
-    "Свій пароль камер; код запрошення лише копіюється; без таблички про копію паролів при своєму паролі."
+    "Пароль камери при додаванні; наша прошивка: вхід ключем, агент, польотник Betaflight і його OSD"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "/r3I24bDecMijh1ERyAZl69hdPRgtFDlJ8HD8hJAUFRGfDI7cK8ik4xltgc8igv4SlHbZoeXUdMKgu+j8CjQDQ=="
+    "value": "ccjzBHFXsAwnzkIkN1RQh+leTogyS+aaWQWBXCQAiu9EpdxHC7t+Gv6+HRO5hTBKxrbwCM4cZs1HaIUQhCyGDQ=="
   }
 }
