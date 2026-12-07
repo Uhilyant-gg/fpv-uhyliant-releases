@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.60",
+  "build": 2060,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.60-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.60/FPV-Uhyliant-v2.0.60-test-UA-Windows.zip",
+    "sha256": "7818a55338d138cdf2014e06ab0155a8d9be3c4bcd6c926b1790bac41362f91c"
+  },
+  "releaseNotes": [
+    "Прошивка камери по мережі: виправлено відмову на офіційній прошивці; вибір мережі групи ZeroTier або WireGuard."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "wCPsZ07mLWdx7e/v4cYBwUEoilue2Q1zxwqXOkTAOo1F/q7G9837ZNwEKnfLZn+DG1+wDeD54U7Tf0DgIKP1Aw=="
+  }
+}
