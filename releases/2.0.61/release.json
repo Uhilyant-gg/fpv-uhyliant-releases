@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.61",
+  "build": 2061,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.61-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.61/FPV-Uhyliant-v2.0.61-test-UA-Windows.zip",
+    "sha256": "3daf34cc310a3012d3fd8516fabdf1843f3859d1998adfe698e0f7add82e1f39"
+  },
+  "releaseNotes": [
+    "Свій пароль камер; код запрошення лише копіюється; без таблички про копію паролів при своєму паролі."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "/r3I24bDecMijh1ERyAZl69hdPRgtFDlJ8HD8hJAUFRGfDI7cK8ik4xltgc8igv4SlHbZoeXUdMKgu+j8CjQDQ=="
+  }
+}
