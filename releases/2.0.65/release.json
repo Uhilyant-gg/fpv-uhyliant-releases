@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.0.65",
+  "build": 2065,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.0.65-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.0.65/FPV-Uhyliant-v2.0.65-test-UA-Windows.zip",
+    "sha256": "5ee7f1230684ecf76f97f66122fa3e087beda8896d5a07447139d347552a953d"
+  },
+  "releaseNotes": [
+    "Прошивка «Uhiles» v0.2.6 (камера знаходить ПК за секунди після зміни мережі, IPv6); тип підключення «IPv6»; відео повертається за кілька секунд при зміні типу чи мережі ПК; стилі OSD польотника; станція пам'ятає вікна й налаштування; «Зона» без тряски; «Втрачено» в підсумку польоту; «Мапа»."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "pu5K1g5vlJIneVUc2/L/DaeTCkhXvt92B3M1YDCvs/bDoj1nY3SU4FIF4Q26K2xLrLVr4HFl8Mhd4eINJpq0CQ=="
+  }
+}
