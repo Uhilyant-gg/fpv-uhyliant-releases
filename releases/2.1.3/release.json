@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.3",
+  "build": 213,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.3-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.3/FPV-Uhyliant-v2.1.3-test-UA-Windows.zip",
+    "sha256": "f318b939cd64ea60c1a29436903f6bb013f84e34bcfdbbdcce450aca2018dff8"
+  },
+  "releaseNotes": [
+    "Камера не зависає (прошивка Uhiles v0.2.12), відео одразу після старту польоту, пресет «Мінімум» у межах кодера, менше підвисань екрана"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "s3I6OoO9bLmRPRsoyphvQCkwgb3p4VBcJLo8RmddFcvv7PyccYL0JUan9fNe5hVt04nR3ZfiHiL2+5ry7ceaCQ=="
+  }
+}
