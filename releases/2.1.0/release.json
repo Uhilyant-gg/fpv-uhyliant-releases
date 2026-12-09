@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.0",
+  "build": 210,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.0-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.0/FPV-Uhyliant-v2.1.0-test-UA-Windows.zip",
+    "sha256": "70d4a618b82477f335dc0c8df7cea5ab34df72dedc83868ccc8366810b3325ac"
+  },
+  "releaseNotes": [
+    "Uhiles only, firmware v0.2.8 (night mode pins, picture, microphone, photo), camera sound, Картинка, ZeroTier removed, real OSD fonts, flight summary and recorder"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "71SEFAOCHQIdVX2vbNMrb43nqXCBGLCTKKgx1CwnNkk6Ev3Ev2ujNkLAKh7tfXUFtxrUZcSmeRap0rRXC6EdBw=="
+  }
+}
