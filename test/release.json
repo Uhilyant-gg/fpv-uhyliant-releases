@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.0",
-  "build": 210,
+  "version": "2.1.1",
+  "build": 211,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.0-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.0/FPV-Uhyliant-v2.1.0-test-UA-Windows.zip",
-    "sha256": "70d4a618b82477f335dc0c8df7cea5ab34df72dedc83868ccc8366810b3325ac"
+    "file": "FPV-Uhyliant-v2.1.1-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.1/FPV-Uhyliant-v2.1.1-test-UA-Windows.zip",
+    "sha256": "d2b44d279a9836c9e3840da7c1b33c031ea36bd52eecc1d014d3e89c9f431a11"
   },
   "releaseNotes": [
-    "Uhiles only, firmware v0.2.8 (night mode pins, picture, microphone, photo), camera sound, Картинка, ZeroTier removed, real OSD fonts, flight summary and recorder"
+    "Uhiles v0.2.10: network watchdog, boot logs, stable MAC, presets on the camera; video no longer stuck waiting for a full frame; OSD logo; 6 OSD fonts"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "71SEFAOCHQIdVX2vbNMrb43nqXCBGLCTKKgx1CwnNkk6Ev3Ev2ujNkLAKh7tfXUFtxrUZcSmeRap0rRXC6EdBw=="
+    "value": "88eW+ywbb2xSyBQVvrT41OFhmFQ+Yst9cWxhwLhelwI8l4fzjRJMEa5jMjUzqpeXMHDY4ItZO+e8cwnxAdByBA=="
   }
 }
