@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.6",
+  "build": 216,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.6-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.6/FPV-Uhyliant-v2.1.6-test-UA-Windows.zip",
+    "sha256": "fede6e25d1c0f444cdd7b068b35d9ae75c717c143cca9496cd645018d6044608"
+  },
+  "releaseNotes": [
+    "Плитка «Зона» знову вмикає зону на камері: станція надсилає камері запити по черзі."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "LQ7qvy9UUjfoDh6JXq1rwgAlZaIBmMmswrQn/VqBPNwff//Ofsu2wixXi0VW0zP9cqTncaLQXz8W1sTSqfidBQ=="
+  }
+}
