@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.9",
+  "build": 219,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.9-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.9/FPV-Uhyliant-v2.1.9-test-UA-Windows.zip",
+    "sha256": "74b9a991cc36b51b133d05874d6ae8e17d6c83db7572638a6ca0d482cd4ce9d5"
+  },
+  "releaseNotes": [
+    "Вікно ⚙ «Кам 1» не стрибає; пояснення налаштувань камери — у підказках при наведенні; «Лампи мерехтять» прибрано (станція сама ставить 50 Гц); налаштування картинки на ПК прибрано, крім «Антитуману»; вікно компактніше й прокручується."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "dgjoBr7rgMV//rRU3uNjT/8ZCC+K5SDBFucrDg0LgPf9azSF9yrVvHD7wKwvwrl5s8FTax4NDdbOcBrairmlBg=="
+  }
+}
