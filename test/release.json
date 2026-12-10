@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.14",
-  "build": 2114,
+  "version": "2.1.15",
+  "build": 2115,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.14-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.14/FPV-Uhyliant-v2.1.14-test-UA-Windows.zip",
-    "sha256": "5d70d429878f5695a8863e28f77a65d285c97311d8ccec864abf1575d32bec91"
+    "file": "FPV-Uhyliant-v2.1.15-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.15/FPV-Uhyliant-v2.1.15-test-UA-Windows.zip",
+    "sha256": "ff2ecf9b9bcf906ca24d10f715bf6c216bf7ef4feb7b3b11f44aaa087a41ccb4"
   },
   "releaseNotes": [
-    "Нові вікна «Зв’язок», «Обладнання», «Пресети відео», «Налаштування OSD»; Зона розумніша; компас, приціли, горизонти; звіт про перезапуск камери"
+    "Вікна сервера, акаунта, камери, «Пульт» простіші; мапа з шарами; панелі польоту; без сірої «димки»; OSD по сітці; керування пультом без перемикача"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "pW48j2PWq4SznA+csox71WnTpKWIGqrn0Fj0oGvteommrnZmCEoIvL85u96pU4hZHPTJcGT3oobtgrOTCt6WAg=="
+    "value": "oxKRQnZNaI13iWB+8mrAskyLBJP5p1Zo16V5qbnJXl1XHV6vDcwOmYsDv6z3I5ByRKNA5YcP66RbeoOD0G33Ag=="
   }
 }
