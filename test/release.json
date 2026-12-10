@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.13",
-  "build": 2113,
+  "version": "2.1.14",
+  "build": 2114,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.13-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.13/FPV-Uhyliant-v2.1.13-test-UA-Windows.zip",
-    "sha256": "e3479e1da20f30a082091a22e9f93261a0a85c24a95f06cce0e53bde3acda8d2"
+    "file": "FPV-Uhyliant-v2.1.14-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.14/FPV-Uhyliant-v2.1.14-test-UA-Windows.zip",
+    "sha256": "5d70d429878f5695a8863e28f77a65d285c97311d8ccec864abf1575d32bec91"
   },
   "releaseNotes": [
-    "Зона: одне вікно камери з ціллю; без мозаїки (3DNR); швидше відео після перезапуску камери; менше кнопок; Uhiles 0.2.20"
+    "Нові вікна «Зв’язок», «Обладнання», «Пресети відео», «Налаштування OSD»; Зона розумніша; компас, приціли, горизонти; звіт про перезапуск камери"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "yuQrvuWbtq0JGWTotWiCFdXM6D+yRVo7tHJ29BSnmFbMHn1Qfpvo5CMNqvm5Rc6qMQc2cI0nN73flmq2WHkAAg=="
+    "value": "pW48j2PWq4SznA+csox71WnTpKWIGqrn0Fj0oGvteommrnZmCEoIvL85u96pU4hZHPTJcGT3oobtgrOTCt6WAg=="
   }
 }
