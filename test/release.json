@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.18",
-  "build": 2118,
+  "version": "2.1.19",
+  "build": 2119,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.18-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.18/FPV-Uhyliant-v2.1.18-test-UA-Windows.zip",
-    "sha256": "9aa098c7dbd1b5528bb73663a6326d7c7c9480db8a380fa617533c154e7650ff"
+    "file": "FPV-Uhyliant-v2.1.19-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.19/FPV-Uhyliant-v2.1.19-test-UA-Windows.zip",
+    "sha256": "bb377f049ea63e95cb9cabdbc9191729e05f75a112786a94f603eb143ddd05ce"
   },
   "releaseNotes": [
-    "2.1.18: відео після «Почати політ» не зависає; камера не перезавантажується сама на головному екрані"
+    "2.1.19: справжній пінг на панелі; камера не перезавантажується після перезапуску станції"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "QzHd4/vfs4WpuAIAhgDijcBia2b20ydrNm9xykeqdCKs8feox32ZTEGEmvpuF4abHTu86QIdeQRSMSX4GnWTBA=="
+    "value": "L+IK9JFazSIZsZSdTVupf+mEMb08WWQv1IGj+An1k94zKjOcOsRnKzIaZKsTzVsy8rP5o/UTNudmumW4gTvUCg=="
   }
 }
