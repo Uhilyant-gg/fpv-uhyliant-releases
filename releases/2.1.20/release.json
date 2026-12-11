@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.20",
+  "build": 2120,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.20-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.20/FPV-Uhyliant-v2.1.20-test-UA-Windows.zip",
+    "sha256": "d275067cf837385d89cd2d7a414170c44d42bc8aea426ed3c78feeb5305a4d10"
+  },
+  "releaseNotes": [
+    "2.1.20: станція не перезапускає тунель WireGuard камери — відео й телеметрія одразу після «Почати політ»"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "lFSHTIUCw2lj6Z/U34crX2JUFiISCESWFhRSPOvedVOYkb73g8mPZjOOKqzxdSkzrHJsSwWhtY/M83eDXJX7Cw=="
+  }
+}
