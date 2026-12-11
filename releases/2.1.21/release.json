@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.21",
+  "build": 2121,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.21/FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
+    "sha256": "54256888ebc853bbf0da214359b2c8f2786228dd6110d3d1a742a8f96908d9cb"
+  },
+  "releaseNotes": [
+    "Starlink: справжній стан антени, обриви в Підсумку польоту, швидше повернення зв'язку після зміни мережі; Uhiles 0.2.22"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "8SYrXBqYf5EeJeX4kG+1dIEk6omnxAgO4L2mYzy65rKrgLJjmL8899IqdSXyD/s0cRWxPyeVLVvkCAsjqSDYCg=="
+  }
+}

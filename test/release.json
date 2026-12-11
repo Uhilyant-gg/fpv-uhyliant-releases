@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.20",
-  "build": 2120,
+  "version": "2.1.21",
+  "build": 2121,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.20-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.20/FPV-Uhyliant-v2.1.20-test-UA-Windows.zip",
-    "sha256": "d275067cf837385d89cd2d7a414170c44d42bc8aea426ed3c78feeb5305a4d10"
+    "file": "FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.21/FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
+    "sha256": "54256888ebc853bbf0da214359b2c8f2786228dd6110d3d1a742a8f96908d9cb"
   },
   "releaseNotes": [
-    "2.1.20: станція не перезапускає тунель WireGuard камери — відео й телеметрія одразу після «Почати політ»"
+    "Starlink: справжній стан антени, обриви в Підсумку польоту, швидше повернення зв'язку після зміни мережі; Uhiles 0.2.22"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "lFSHTIUCw2lj6Z/U34crX2JUFiISCESWFhRSPOvedVOYkb73g8mPZjOOKqzxdSkzrHJsSwWhtY/M83eDXJX7Cw=="
+    "value": "8SYrXBqYf5EeJeX4kG+1dIEk6omnxAgO4L2mYzy65rKrgLJjmL8899IqdSXyD/s0cRWxPyeVLVvkCAsjqSDYCg=="
   }
 }
