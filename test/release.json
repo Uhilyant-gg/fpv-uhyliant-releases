@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.15",
-  "build": 2115,
+  "version": "2.1.16",
+  "build": 2116,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.15-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.15/FPV-Uhyliant-v2.1.15-test-UA-Windows.zip",
-    "sha256": "ff2ecf9b9bcf906ca24d10f715bf6c216bf7ef4feb7b3b11f44aaa087a41ccb4"
+    "file": "FPV-Uhyliant-v2.1.16-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.16/FPV-Uhyliant-v2.1.16-test-UA-Windows.zip",
+    "sha256": "912cb80e0d1fba14225464467ea099b5fbdf799039601e8aace00e94a0e1fa76"
   },
   "releaseNotes": [
-    "Вікна сервера, акаунта, камери, «Пульт» простіші; мапа з шарами; панелі польоту; без сірої «димки»; OSD по сітці; керування пультом без перемикача"
+    "Станцію закрили в польоті — польотний екран відкривається сам (failsafe до нього); передача керування в групі; камера сама знаходить станцію; «хаос»-перевірки й час відновлення в «Підсумку польоту»; стилі OSD; захват цілі лівою кнопкою; графік затримки; OSD українською."
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "oxKRQnZNaI13iWB+8mrAskyLBJP5p1Zo16V5qbnJXl1XHV6vDcwOmYsDv6z3I5ByRKNA5YcP66RbeoOD0G33Ag=="
+    "value": "huB58ZntERKWkmt2BlcJok1Zn5CW1los7YeO9FeezRUBWnsl5KiAqyb8UcOcZS7/iujquIG3fgRxqUu1dDTHDw=="
   }
 }
