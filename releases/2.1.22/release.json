@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.22",
+  "build": 2122,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.22-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.22/FPV-Uhyliant-v2.1.22-test-UA-Windows.zip",
+    "sha256": "f44b2c58d456dc296913d023089587195ca935d6a8e283f1ad731541dc51843b"
+  },
+  "releaseNotes": [
+    "Керування Starlink, Обладнання без згортання, підсумок польоту завжди"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "CsOcYTenX6BQMecPaaJW3oZUx9hrWKnQ6z/VDCx4MCuxDogGYbO+BfxlpOgnZoNyv+yUqQa0PsAel0wzk4brAg=="
+  }
+}

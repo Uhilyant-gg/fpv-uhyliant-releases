@@ -1,22 +1,22 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.21",
-  "build": 2121,
+  "version": "2.1.22",
+  "build": 2122,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.21/FPV-Uhyliant-v2.1.21-test-UA-Windows.zip",
-    "sha256": "54256888ebc853bbf0da214359b2c8f2786228dd6110d3d1a742a8f96908d9cb"
+    "file": "FPV-Uhyliant-v2.1.22-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.22/FPV-Uhyliant-v2.1.22-test-UA-Windows.zip",
+    "sha256": "f44b2c58d456dc296913d023089587195ca935d6a8e283f1ad731541dc51843b"
   },
   "releaseNotes": [
-    "Starlink: справжній стан антени, обриви в Підсумку польоту, швидше повернення зв'язку після зміни мережі; Uhiles 0.2.22"
+    "Керування Starlink, Обладнання без згортання, підсумок польоту завжди"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "8SYrXBqYf5EeJeX4kG+1dIEk6omnxAgO4L2mYzy65rKrgLJjmL8899IqdSXyD/s0cRWxPyeVLVvkCAsjqSDYCg=="
+    "value": "CsOcYTenX6BQMecPaaJW3oZUx9hrWKnQ6z/VDCx4MCuxDogGYbO+BfxlpOgnZoNyv+yUqQa0PsAel0wzk4brAg=="
   }
 }
