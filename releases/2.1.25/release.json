@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.25",
+  "build": 2125,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.25-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.25/FPV-Uhyliant-v2.1.25-test-UA-Windows.zip",
+    "sha256": "363412e4300cc4a4498b68a81b9d520a263820249eef1830062e22c782dd850c"
+  },
+  "releaseNotes": [
+    "Прошивка Uhiles 2.1.25 (номер = станції), нові вікна Зв’язок/Starlink/Обладнання/OSD, компас з вітром, Авто на камері знижує якість, захват цілі тумблером, безпека камери"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "OsNM3DAX2ega5ejT55KQ5JNwx+qbcXGPUWuTirDaMALVt+U+ax9gfTKQECQ8EJmgkgJ5R9o9YmTSJl7rrXRDCw=="
+  }
+}
