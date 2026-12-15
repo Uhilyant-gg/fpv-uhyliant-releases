@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.26",
+  "build": 2126,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.26-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.26/FPV-Uhyliant-v2.1.26-test-UA-Windows.zip",
+    "sha256": "d5a8840b85f612af43db55c90aff07f51f71789b10b433cc0f3e6637563004fc"
+  },
+  "releaseNotes": [
+    "Прошивка Uhiles 2.1.26: ціль веде сама камера, захват влучає в те, що на екрані; компактні вікна Зв’язок/Starlink/Обладнання/пульт/камера; курс зі Starlink; політ з ×1; інструкції «Перед польотом»"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "f2gu2EA01GfLfGtwvoIHOQ3vMiVAa3Km33SebOtD3KZk/zGGA9EXf4ci5ZHxbUa3b3t62msODaUNExbMzhENDQ=="
+  }
+}
