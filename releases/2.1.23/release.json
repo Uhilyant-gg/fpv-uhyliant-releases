@@ -1,0 +1,22 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.23",
+  "build": 2123,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.23-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.23/FPV-Uhyliant-v2.1.23-test-UA-Windows.zip",
+    "sha256": "16196b6ad999bb7db7fc3a71b8c3c944dd7de3b7c466097182ac1a6ada5a2f85"
+  },
+  "releaseNotes": [
+    "Вікно Starlink зручніше, Обладнання показує Starlink, порядок мереж у налаштуваннях камери"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "np1pVZkyyyciJrz4vjgOfXAqfS/zmenAn+mRLPEJNc7WCfBwc2pnU7NVUEY6dWucaAKahECzCCdD6gxNv5GqCQ=="
+  }
+}
