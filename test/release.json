@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.29",
-  "build": 2129,
+  "version": "2.1.30",
+  "build": 2130,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.29-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.29/FPV-Uhyliant-v2.1.29-test-UA-Windows.zip",
-    "sha256": "3a1d69e83816b528942fdb34df578cc21cfaed6a4df55d4925c4ce25a06fa8af",
-    "size": 160867053
+    "file": "FPV-Uhyliant-v2.1.30-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.30/FPV-Uhyliant-v2.1.30-test-UA-Windows.zip",
+    "sha256": "209a5fc7962f48519f2ef3c28f6138817fc206f13e343a084b03625b781fd298",
+    "size": 160882499
   },
   "releaseNotes": [
-    "Прошивка Uhiles 2.1.29 (якість у рамці захвату); захват правою кнопкою, тумблер головніший, режими «Стежити за ціллю»/«Точка на екрані»; «▶ Політ» без вікна; мапа неба носом угору; нові «Польотні логи»; станція прошиває камеру з OpenIPC"
+    "Прошивка Uhiles 2.1.30: тепловізор у кадрі 21–25 к/с без чорних смуг; з тепловізором відео саме до 30 к/с; копія флешки перед «Прошивка з нуля»; кбіт/с замість «0,0 Мбіт/с»; компактні картки пристроїв"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "KNDWOkHEkt+rASlDKAM0gxq6FuxazYDggYn0+CW10/qOK5m84QSnr5oxSg4tnbnit87E8hi9HwzOSChDPqBjAA=="
+    "value": "tew7xM2I60Q4ZNo0OLkGOOjUWYLVwmO5VpWC3krpzHh+KiRuZOZN2uK4PUObXSCYscLyyJnlIqwZH4MyJ2tCCg=="
   }
 }
