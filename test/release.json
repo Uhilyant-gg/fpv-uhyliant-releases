@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.27",
-  "build": 2127,
+  "version": "2.1.28",
+  "build": 2128,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.27-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.27/FPV-Uhyliant-v2.1.27-test-UA-Windows.zip",
-    "sha256": "e1e2b56192d19e33b9176d02bc4af72de59ec748e2bef94ccbad18ac294dfcd8",
-    "size": 160838310
+    "file": "FPV-Uhyliant-v2.1.28-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.28/FPV-Uhyliant-v2.1.28-test-UA-Windows.zip",
+    "sha256": "c20191bd23fa80952aba90ada554de28d8d28821fabd075bb624ded193b18924",
+    "size": 160859892
   },
   "releaseNotes": [
-    "Прошивка Uhiles 2.1.27: трекер легший для камери; вікна за новим макетом; точний таймер кадрів керування; аудит 2.1.26 (передача керування, ARM, WireGuard, захист камери)"
+    "Прошивка Uhiles 2.1.28; захват цілі лівою кнопкою знову працює; вікна за зауваженнями («Перед польотом», графік Starlink); налаштування зв’язку камери з порядком для «Авто»; час камери сам"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "MkTy3WPIt5Vnqze7tDFbrYAXSIczXndA0PHt5I5mLslIguABkDBZB5Gm4gxB3E6p7ev7lqrGTBnOPBKc0RU1Cg=="
+    "value": "BFjAFrQpwj0LbyEsXXdqyuF2ZEhjkPUf1FOv/Lrn13AuuBy5IF9PcigWjNq60xiU25Zz+4YohiZjAtaSfhJsDw=="
   }
 }
