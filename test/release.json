@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.32",
-  "build": 2132,
+  "version": "2.1.33",
+  "build": 2133,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.32-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.32/FPV-Uhyliant-v2.1.32-test-UA-Windows.zip",
-    "sha256": "48a79b003d1dc05d595fd5ffec8b91eaed5a3226c774a274886cbb09d2a1f2af",
-    "size": 160988972
+    "file": "FPV-Uhyliant-v2.1.33-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.33/FPV-Uhyliant-v2.1.33-test-UA-Windows.zip",
+    "sha256": "b92cb360cd289fbe0dc8ecd313211ef57309b40dd3d2462fcaae3c0b0d4ca5c5",
+    "size": 161029039
   },
   "releaseNotes": [
-    "Uhiles 2.1.32, телеметрія першою, камера 2 · USB, пресети на кожну камеру, рядок повідомлень, нові налаштування"
+    "Uhiles 2.1.33, картинка за 0,3 с, пауза відео на головному екрані, камера 2 в такт, рамки вікон"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "NTyz/SBR2adXcNjmHxXgd6vqqi1pIDU/DKEG6bHyqcsDAmKXOIdFSH4xju6dRe/D24XZJyKLSSVkx88NQKPKCg=="
+    "value": "VTCdQ6BbnLIJdIuUKHX+RXfCrR17nTDvC+q1ghKss1YW7BWw+KIH/sByJw4KiYEg8KtzWEAcaT1BZ6ACHPsLAA=="
   }
 }
