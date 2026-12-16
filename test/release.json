@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.31",
-  "build": 2131,
+  "version": "2.1.32",
+  "build": 2132,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.31-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.31/FPV-Uhyliant-v2.1.31-test-UA-Windows.zip",
-    "sha256": "d58373aafa7260aa14daac2e424fd0cc21f39da577dbcd912be844ee2e2c7a48",
-    "size": 160927655
+    "file": "FPV-Uhyliant-v2.1.32-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.32/FPV-Uhyliant-v2.1.32-test-UA-Windows.zip",
+    "sha256": "48a79b003d1dc05d595fd5ffec8b91eaed5a3226c774a274886cbb09d2a1f2af",
+    "size": 160988972
   },
   "releaseNotes": [
-    "Прошивка Uhiles 2.1.31: друге відео (тепловізор) окремим потоком, «USB-пристрої» в ⚙; налаштування тепловізора; захват без шуму навколо цілі; вікно зуму при захваті"
+    "Uhiles 2.1.32, телеметрія першою, камера 2 · USB, пресети на кожну камеру, рядок повідомлень, нові налаштування"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "xHQIXTjVJb4IUnNA/B8bl+XIbgzh/PGgRwyOh0griCF38UsdmT7BG4w3A0lAQwDIPFzmhV0d054CZNInKjF1Cg=="
+    "value": "NTyz/SBR2adXcNjmHxXgd6vqqi1pIDU/DKEG6bHyqcsDAmKXOIdFSH4xju6dRe/D24XZJyKLSSVkx88NQKPKCg=="
   }
 }
