@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.36",
-  "build": 2136,
+  "version": "2.1.37",
+  "build": 2137,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.36-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.36/FPV-Uhyliant-v2.1.36-test-UA-Windows.zip",
-    "sha256": "01a0a53c465f1ce9f190e0329db704cfbb7b8811bebce18c793f400e1f15f76f",
-    "size": 161106495
+    "file": "FPV-Uhyliant-v2.1.37-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.37/FPV-Uhyliant-v2.1.37-test-UA-Windows.zip",
+    "sha256": "60ee2a9a15d60858c041c6dd8aa3032f62676607b3e06e9f6718e4b6c920d919",
+    "size": 161122750
   },
   "releaseNotes": [
-    "Вікно зуму без тремтіння; без надписів біля рамки цілі; зона приземлення без GPS і з хрестиком; Uhiles 2.1.36"
+    "2.1.37: камера відпочиває на головному екрані, перезапуск камери без хибних тривог і камера 2 одразу, пояснення жовтої крапки, прокрутка «Обладнання», мінікарта без чорної смуги, прошивка Uhiles 2.1.37"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "7f4BSpnbIgGbSq/esIYFG2LaYbmbrexd9vMRDD4HWZ5X6zpGJwvUb5HORkqMi96/hpJdM/wrteUTk3WPhCcnAg=="
+    "value": "ndcC5l/33MdIuyAzWH4O4m6/LxLTvDYoYd0hmp+AZD9nzLoB4opLvGnYNUkMcOxxBaL20CT6+kNTg8KAxe7fAA=="
   }
 }
