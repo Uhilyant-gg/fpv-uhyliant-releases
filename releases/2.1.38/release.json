@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.38",
+  "build": 2138,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.38-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.38/FPV-Uhyliant-v2.1.38-test-UA-Windows.zip",
+    "sha256": "74374c6539663dd979d2dbb67819b9a8c4945cc218ce22f484e981bd51f20466",
+    "size": 161142608
+  },
+  "releaseNotes": [
+    "Випуск 2.1.38: виправлення за аудитом 2.1.37, стабільний канал оновлень, прошивка Uhiles 2.1.38"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "UHu+JdKJHGoIpmkbkNSEm2J2t6Z/CDdgkPE89jUdLQPXvRduM2TnlwhP2gNgsxncqDLgkKjIqgopKui+6nMwAA=="
+  }
+}

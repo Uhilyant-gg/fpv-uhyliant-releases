@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.37",
-  "build": 2137,
+  "version": "2.1.38",
+  "build": 2138,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.37-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.37/FPV-Uhyliant-v2.1.37-test-UA-Windows.zip",
-    "sha256": "60ee2a9a15d60858c041c6dd8aa3032f62676607b3e06e9f6718e4b6c920d919",
-    "size": 161122750
+    "file": "FPV-Uhyliant-v2.1.38-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.38/FPV-Uhyliant-v2.1.38-test-UA-Windows.zip",
+    "sha256": "74374c6539663dd979d2dbb67819b9a8c4945cc218ce22f484e981bd51f20466",
+    "size": 161142608
   },
   "releaseNotes": [
-    "2.1.37: камера відпочиває на головному екрані, перезапуск камери без хибних тривог і камера 2 одразу, пояснення жовтої крапки, прокрутка «Обладнання», мінікарта без чорної смуги, прошивка Uhiles 2.1.37"
+    "Випуск 2.1.38: виправлення за аудитом 2.1.37, стабільний канал оновлень, прошивка Uhiles 2.1.38"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "ndcC5l/33MdIuyAzWH4O4m6/LxLTvDYoYd0hmp+AZD9nzLoB4opLvGnYNUkMcOxxBaL20CT6+kNTg8KAxe7fAA=="
+    "value": "UHu+JdKJHGoIpmkbkNSEm2J2t6Z/CDdgkPE89jUdLQPXvRduM2TnlwhP2gNgsxncqDLgkKjIqgopKui+6nMwAA=="
   }
 }
