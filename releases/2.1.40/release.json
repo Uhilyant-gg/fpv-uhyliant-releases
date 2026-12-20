@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.40",
+  "build": 2140,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.40-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.40/FPV-Uhyliant-v2.1.40-test-UA-Windows.zip",
+    "sha256": "33c0498e9938148c596ccdf59efcf1716d7a3d61a8eba458a2feae1f95c4d4e7",
+    "size": 161102085
+  },
+  "releaseNotes": [
+    "Станція 2.1.40: старт, картки пристроїв, вікно камери, панель Мапа з шарами (лінії, погода); Uhiles 2.1.40"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "wKN5nvEOSsuniWfOf4OJxnjGHTMdv6DjVb+E17kZWnpfU2CGMflFkA77OgmsFVnX53nEJ9vFD/0d2pWkzsbWAA=="
+  }
+}
