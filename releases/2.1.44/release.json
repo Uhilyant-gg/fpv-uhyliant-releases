@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.44",
+  "build": 2144,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.44-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.44/FPV-Uhyliant-v2.1.44-test-UA-Windows.zip",
+    "sha256": "af4fb276dcc478c8e1654e6514b0bf5f603c3d9f699fe1dc1e29585178d176fe",
+    "size": 161197158
+  },
+  "releaseNotes": [
+    "Один акаунт (майстер: пошта, пароль, позивний, код із листа), перший запуск без інтернету, «Вийти на всіх інших ПК»; окремий прихований пароль кожної камери; «Повернути стандартну прошивку»; ліцензії (поки безкоштовно); хмара оновлюється разом зі станцією; прошивка Uhiles 2.1.44"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "BGDpGwy/TwxhiadTfrvnhJV4HrqEeDgHJ6MpU5CDd+jTmRl50QE89Ty3MagZnoGazLNnihg7MEMhHGXJHID5Bg=="
+  }
+}
