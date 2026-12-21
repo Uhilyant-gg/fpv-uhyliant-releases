@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.40",
-  "build": 2140,
+  "version": "2.1.41",
+  "build": 2141,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.40-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.40/FPV-Uhyliant-v2.1.40-test-UA-Windows.zip",
-    "sha256": "33c0498e9938148c596ccdf59efcf1716d7a3d61a8eba458a2feae1f95c4d4e7",
-    "size": 161102085
+    "file": "FPV-Uhyliant-v2.1.41-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.41/FPV-Uhyliant-v2.1.41-test-UA-Windows.zip",
+    "sha256": "edc636f1cb6b9592ee9993f3820a16bfc36773220f9cbe538dbd0530860d332b",
+    "size": 161106768
   },
   "releaseNotes": [
-    "Станція 2.1.40: старт, картки пристроїв, вікно камери, панель Мапа з шарами (лінії, погода); Uhiles 2.1.40"
+    "Станція 2.1.41: прокрутка мапи, старт без завмирання звуку, напис про польотник, кнопка «Оновити», запасні сервери перешкод; Uhiles 2.1.41"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "wKN5nvEOSsuniWfOf4OJxnjGHTMdv6DjVb+E17kZWnpfU2CGMflFkA77OgmsFVnX53nEJ9vFD/0d2pWkzsbWAA=="
+    "value": "Vib7lf1u4UNVYmCMuMzTIJb9OM24tGPUGfJROcnK+m2kyZnioW+dQJyw7f3Y9WXP4zQKzusxPDgRjylk0N9VCQ=="
   }
 }
