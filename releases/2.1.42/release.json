@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.42",
+  "build": 2142,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.42-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.42/FPV-Uhyliant-v2.1.42-test-UA-Windows.zip",
+    "sha256": "2804883d4e59dd64e33afb3ddd194a169c2d2fd96d5b9f9e677e5591829abf3e",
+    "size": 161161478
+  },
+  "releaseNotes": [
+    "Хмарний акаунт: вхід на іншому ПК і код відновлення; нова адреса довідника uh-meet; без завмирання після польоту; список записів читається у фоні"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "vhXJPpOqPSnxqXTadkSg6BmBMOlsRYd70CKtX8YS/37lVfYzJ2s+DETFJTeO4N66SataLJlToL/+LZZVkFOYBg=="
+  }
+}
