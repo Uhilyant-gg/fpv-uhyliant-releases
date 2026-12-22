@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.47",
-  "build": 2147,
+  "version": "2.1.48",
+  "build": 2148,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.47-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.47/FPV-Uhyliant-v2.1.47-test-UA-Windows.zip",
-    "sha256": "28ae4ad10d77deedb4ee426f7a788efb91633a96fd925f678ad62212d01b15a2",
-    "size": 161350455
+    "file": "FPV-Uhyliant-v2.1.48-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.48/FPV-Uhyliant-v2.1.48-test-UA-Windows.zip",
+    "sha256": "3b85d48ea836e8dbbafe668adfd476c4a46269be1b58325591185b8f1acab8fc",
+    "size": 161367567
   },
   "releaseNotes": [
-    "2.1.47: камера 2 знову показує картинку, керування й дані польотника повертаються разом із камерою після її перезапуску в польоті, тумблер ARM помічається вже на першому «▶», висота без стрибків, видалена камера не повертається, чесніший підсумок польоту, нова прошивка камери Uhiles 2.1.47"
+    "Керування після перезапуску камери: ARM не проходить на роззброєний дрон, керування повертається швидше і завжди. Виправлено зависання камери в польоті. Камера 2: USB-камери з MJPG, карта захоплення і пряме USB визначаються самі. Нова прошивка Uhiles 2.1.48."
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "UU4PHPCL6gshNtQ4HDkAgEtAXvAdH1+FKFgOB7YqZlc/9wl+Zx0jANwSg6e762woMHUfdQZRKan6lvNgpo6aAw=="
+    "value": "SWI7Or4nxbzdx1AxnHPzxJZyGpjStR9gvvg0hHbXy4bIMxDh8b8klAANJMVMOCrgGy4AbAxnRu420vk9XZrRCg=="
   }
 }

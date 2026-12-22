@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.48",
+  "build": 2148,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.48-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.48/FPV-Uhyliant-v2.1.48-test-UA-Windows.zip",
+    "sha256": "3b85d48ea836e8dbbafe668adfd476c4a46269be1b58325591185b8f1acab8fc",
+    "size": 161367567
+  },
+  "releaseNotes": [
+    "Керування після перезапуску камери: ARM не проходить на роззброєний дрон, керування повертається швидше і завжди. Виправлено зависання камери в польоті. Камера 2: USB-камери з MJPG, карта захоплення і пряме USB визначаються самі. Нова прошивка Uhiles 2.1.48."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "SWI7Or4nxbzdx1AxnHPzxJZyGpjStR9gvvg0hHbXy4bIMxDh8b8klAANJMVMOCrgGy4AbAxnRu420vk9XZrRCg=="
+  }
+}
