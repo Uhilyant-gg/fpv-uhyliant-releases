@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.44",
-  "build": 2144,
+  "version": "2.1.45",
+  "build": 2145,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.44-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.44/FPV-Uhyliant-v2.1.44-test-UA-Windows.zip",
-    "sha256": "af4fb276dcc478c8e1654e6514b0bf5f603c3d9f699fe1dc1e29585178d176fe",
-    "size": 161197158
+    "file": "FPV-Uhyliant-v2.1.45-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.45/FPV-Uhyliant-v2.1.45-test-UA-Windows.zip",
+    "sha256": "a8b5cc20dd312e53028addd9cef16b382b7e39ee0ef5954d3cc809439b3da357",
+    "size": 161267339
   },
   "releaseNotes": [
-    "Один акаунт (майстер: пошта, пароль, позивний, код із листа), перший запуск без інтернету, «Вийти на всіх інших ПК»; окремий прихований пароль кожної камери; «Повернути стандартну прошивку»; ліцензії (поки безкоштовно); хмара оновлюється разом зі станцією; прошивка Uhiles 2.1.44"
+    "Група в хмарі: ролі, вступ за кодом UH; реєстрація за кодом групи; вхід у хмару зберігається; застаріла чи не перевірена камера не летить; спокійніше «Авто»; перезапуск камери без хибної тривоги; «Заборона арму» тримає арм стіком на ArduPilot; камера 2 без чорних країв; нова прошивка Uhiles 2.1.45"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "BGDpGwy/TwxhiadTfrvnhJV4HrqEeDgHJ6MpU5CDd+jTmRl50QE89Ty3MagZnoGazLNnihg7MEMhHGXJHID5Bg=="
+    "value": "kfp0pZI0bfpHR9U74WYRtUN3ucnt7E+232kFk8CBDOPl2O6ouSdARl77E9Cza1xM+TGwFMWFWrGrb4WmCKdyDQ=="
   }
 }
