@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.46",
-  "build": 2146,
+  "version": "2.1.47",
+  "build": 2147,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.46-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.46/FPV-Uhyliant-v2.1.46-test-UA-Windows.zip",
-    "sha256": "4b17b9258a8e52ae96f4a559370f0ed554022af112766d8e26ef1f28394139fd",
-    "size": 161309620
+    "file": "FPV-Uhyliant-v2.1.47-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.47/FPV-Uhyliant-v2.1.47-test-UA-Windows.zip",
+    "sha256": "28ae4ad10d77deedb4ee426f7a788efb91633a96fd925f678ad62212d01b15a2",
+    "size": 161350455
   },
   "releaseNotes": [
-    "Керування не ввімкнене — видно одразу, що зробити; спокійний перезапуск камери в польоті; чесний підсумок польоту; камери самі додаються до групи в хмарі; «Вийти з сервера» більше не видаляє групу; «Забули пароль?» і «Видалити акаунт назавжди» в «Акаунті»; Uhiles 2.1.46 — той самий код, новий номер"
+    "2.1.47: камера 2 знову показує картинку, керування й дані польотника повертаються разом із камерою після її перезапуску в польоті, тумблер ARM помічається вже на першому «▶», висота без стрибків, видалена камера не повертається, чесніший підсумок польоту, нова прошивка камери Uhiles 2.1.47"
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "xNdyKuKPptnRr9ipUdT0Qx7QkWxwiZKEvXIKe2lus9dlPdXOSd8TnkWy1hVUOMuzpAXSFQUWtSOHN1NVIR8PAA=="
+    "value": "UU4PHPCL6gshNtQ4HDkAgEtAXvAdH1+FKFgOB7YqZlc/9wl+Zx0jANwSg6e762woMHUfdQZRKan6lvNgpo6aAw=="
   }
 }
