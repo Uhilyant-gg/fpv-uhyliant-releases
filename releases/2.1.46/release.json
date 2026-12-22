@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.46",
+  "build": 2146,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.46-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.46/FPV-Uhyliant-v2.1.46-test-UA-Windows.zip",
+    "sha256": "4b17b9258a8e52ae96f4a559370f0ed554022af112766d8e26ef1f28394139fd",
+    "size": 161309620
+  },
+  "releaseNotes": [
+    "Керування не ввімкнене — видно одразу, що зробити; спокійний перезапуск камери в польоті; чесний підсумок польоту; камери самі додаються до групи в хмарі; «Вийти з сервера» більше не видаляє групу; «Забули пароль?» і «Видалити акаунт назавжди» в «Акаунті»; Uhiles 2.1.46 — той самий код, новий номер"
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "xNdyKuKPptnRr9ipUdT0Qx7QkWxwiZKEvXIKe2lus9dlPdXOSd8TnkWy1hVUOMuzpAXSFQUWtSOHN1NVIR8PAA=="
+  }
+}
