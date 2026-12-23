@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.49",
+  "build": 2149,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.49-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.49/FPV-Uhyliant-v2.1.49-test-UA-Windows.zip",
+    "sha256": "18db35263579211006c0a2994cdd0a735fe8152dcb3bb0c33b43d1a461947802",
+    "size": 161553586
+  },
+  "releaseNotes": [
+    "Виправлення повного аудиту 2.1.48 і перевірки на дроні: безпека польоту з двома станціями, передача керування, відео (обвал бітрейту, камера 2), надійність оновлення й запису, захист акаунта й групи, прибране зайве з екранів. Нова прошивка камери Uhiles 2.1.49. Оновіть усі ПК групи."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "t+qUIOy8As/9hjaHaQxnUtmgLMx3Xl8ZNuSK27YHlGfpEp1Pk5W0JSRRK4M20WXyjNGNKYy0pUdPNSDtIyyRBA=="
+  }
+}
