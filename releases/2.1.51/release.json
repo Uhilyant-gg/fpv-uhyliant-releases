@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.51",
+  "build": 2151,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.51-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.51/FPV-Uhyliant-v2.1.51-test-UA-Windows.zip",
+    "sha256": "95651ea10b87100f353a7ef692371c2e99d402d62f3577e9923102875e4caab2",
+    "size": 161644839
+  },
+  "releaseNotes": [
+    "Камера 2 сповільнюється замість паузи й швидше повертається після обриву. Запис польоту одним файлом, який відкривається й після аварії. Помітніша верхня панель, затримка відео лише по мережі, мала карта без чорної смуги. Прошивка камери 2.1.51: оновіть камеру на землі, без пропелерів, потім вимкніть і ввімкніть живлення дрона."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "+CEXb2A2+2+6GycDthquosS9K2zXcWg1aZ0ZSsbot9D0+VrcxY6hzc3gBStyRx9+Ev+fLACokpeO/e0q1aS+Ag=="
+  }
+}
