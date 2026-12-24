@@ -1,0 +1,23 @@
+{
+  "product": "FPV-Uhyliant",
+  "channel": "test",
+  "version": "2.1.52",
+  "build": 2152,
+  "mandatory": false,
+  "minVersion": "",
+  "minimumUpdaterVersion": "1.5.0",
+  "package": {
+    "file": "FPV-Uhyliant-v2.1.52-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.52/FPV-Uhyliant-v2.1.52-test-UA-Windows.zip",
+    "sha256": "ff6796cb618a3ce6229a2b3d52a9857740001d80ef83a4fe694ac9b6c7797990",
+    "size": 161678474
+  },
+  "releaseNotes": [
+    "Виправлено раптове закриття станції. Дві камери ділять канал: перевагу має та, що на весь екран. Запис і трансляція показують те, що бачить оператор. Видно всі тривоги, найважливіша перша. Попередження до арму, коли польотник не помітить втрату зв’язку. Надійніша прошивка камери програматором. Нова прошивка камери Uhiles 2.1.52: спершу перевірка на землі без пропелерів."
+  ],
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "fpv-uhyliant-production-v1",
+    "value": "mH6JFRTn7ojhTEYWxOGpNKjyH1taHUg2jM2ihXUurzHB/pG7Jn1ovTp+lBKxbVDiAL7vxCb7+3gWviuZPWh3DA=="
+  }
+}
