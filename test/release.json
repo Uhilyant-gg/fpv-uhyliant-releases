@@ -1,23 +1,23 @@
 {
   "product": "FPV-Uhyliant",
   "channel": "test",
-  "version": "2.1.52",
-  "build": 2152,
+  "version": "2.1.53",
+  "build": 2153,
   "mandatory": false,
   "minVersion": "",
   "minimumUpdaterVersion": "1.5.0",
   "package": {
-    "file": "FPV-Uhyliant-v2.1.52-test-UA-Windows.zip",
-    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.52/FPV-Uhyliant-v2.1.52-test-UA-Windows.zip",
-    "sha256": "ff6796cb618a3ce6229a2b3d52a9857740001d80ef83a4fe694ac9b6c7797990",
-    "size": 161678474
+    "file": "FPV-Uhyliant-v2.1.53-test-UA-Windows.zip",
+    "url": "https://github.com/Uhilyant-gg/fpv-uhyliant-releases/releases/download/v2.1.53/FPV-Uhyliant-v2.1.53-test-UA-Windows.zip",
+    "sha256": "a9dcf985618b500f10370f3abed7e2eacada2e5ed9a67e146c08289efc6677e0",
+    "size": 161735572
   },
   "releaseNotes": [
-    "Виправлено раптове закриття станції. Дві камери ділять канал: перевагу має та, що на весь екран. Запис і трансляція показують те, що бачить оператор. Видно всі тривоги, найважливіша перша. Попередження до арму, коли польотник не помітить втрату зв’язку. Надійніша прошивка камери програматором. Нова прошивка камери Uhiles 2.1.52: спершу перевірка на землі без пропелерів."
+    "Дроном керує лише польотний екран: після «Вийти» команди припиняються одразу. «Тримати» до 600 секунд і пояснення, що зробить польотник. Менше пауз керування й відео, коли ПК зайнятий. Запис і трансляція йдуть і зі згорнутим вікном. Нова верхня панель польоту. Нова прошивка камери Uhiles 2.1.53: спершу перевірка на землі без пропелерів."
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "fpv-uhyliant-production-v1",
-    "value": "mH6JFRTn7ojhTEYWxOGpNKjyH1taHUg2jM2ihXUurzHB/pG7Jn1ovTp+lBKxbVDiAL7vxCb7+3gWviuZPWh3DA=="
+    "value": "a6YZCCsOWuoXd2qlmpYDAtCc/leaCNsKTdi+X8Op4aRmKYxzZOfueDw8Lb7zGNmMYp4jlf/8EmLY+HkfepHNDw=="
   }
 }
